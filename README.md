@@ -12,7 +12,14 @@ npm run build     # versión final, en dist/
 npm run preview   # revisar la versión final
 ```
 
-Para publicar, sube el contenido de `dist/` a cualquier hosting estático con HTTPS.
+## Publicación
+
+Se publica en Cloudflare (Workers, solo archivos estáticos), según `wrangler.jsonc`. Con el repositorio conectado en el panel de Cloudflare, cada `git push` a `main` actualiza la web:
+
+- Comando de compilación: `npm run build`
+- Comando de despliegue: `npx wrangler deploy`
+
+El contenido de `dist/` también sirve en cualquier otro hosting estático con HTTPS.
 
 ## Dónde está cada cosa
 
