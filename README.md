@@ -1,0 +1,31 @@
+# Santo Rosario
+
+Web instalable para rezar el rosario paso a paso, en español, inglés y portugués. Funciona sin internet y no usa servidor ni cuentas: las preferencias y el avance se guardan en el dispositivo.
+
+## Comandos
+
+```bash
+npm install       # una sola vez
+npm run dev       # desarrollo, en http://localhost:5173
+npm test          # pruebas de la lógica del rezo
+npm run build     # versión final, en dist/
+npm run preview   # revisar la versión final
+```
+
+Para publicar, sube el contenido de `dist/` a cualquier hosting estático con HTTPS.
+
+## Dónde está cada cosa
+
+- `src/content/es.ts`, `en.ts`, `pt.ts`: todos los textos y oraciones.
+- `src/content/media.ts`: pinturas y audios. Los archivos van en `public/`.
+- `src/lib/steps.ts`: el orden de las oraciones.
+- `src/lib/mysteries.ts`: misterios de cada día y jaculatorias de cada motivo.
+- `src/lib/theme.ts`: colores y tamaños de letra.
+- `src/components/`: las pantallas.
+
+## Contenido pendiente
+
+- Citas bíblicas: todas en inglés y portugués; en español, Hechos 1, 9 y 2, 4 (`quote` vacío).
+- Pinturas: las 20 (`image` vacío). Revisar la licencia de cada archivo.
+- Audios de reflexión: el reproductor aparece solo donde haya uno.
+- Revisión de las oraciones en los tres idiomas.

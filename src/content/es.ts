@@ -1,0 +1,374 @@
+import type { Content } from './types';
+
+export const es: Content = {
+  ui: {
+    title: 'Santo Rosario',
+    today: 'Hoy es ',
+    start: 'Desliza para iniciar',
+    motiveTitle: 'Motivo del rosario',
+    cont: 'Desliza para continuar',
+    litanyOpt: 'Rezar las letanías al final',
+    home: 'Inicio',
+    audioTitle: 'Reflexión en audio',
+    config: 'Configuración',
+    language: 'Idioma',
+    colors: 'Colores',
+    jacTitle: 'Jaculatorias',
+    jacHelp: 'Marca las que quieres rezar al final de cada misterio, según el motivo.',
+    done: 'Listo',
+    hide: 'Ocultar texto',
+    show: 'Mostrar texto',
+    finish: 'Terminar',
+    next: 'Siguiente',
+    rosary: 'Rosario con una imagen de la Virgen al centro',
+    back: 'Anterior',
+    resume: 'Continuar el rosario',
+    mysteriesLabel: 'Misterios',
+    mysteriesToday: 'Hoy: ',
+    appearance: 'Apariencia',
+    themes: { auto: 'Automático', light: 'Claro', dark: 'Oscuro' },
+    textSize: 'Tamaño de letra',
+    sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muy grande' },
+    artSearch: 'Buscar la pintura en Wikimedia',
+  },
+  days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'],
+  sets: {
+    gozosos: 'Misterios gozosos',
+    dolorosos: 'Misterios dolorosos',
+    gloriosos: 'Misterios gloriosos',
+    luminosos: 'Misterios luminosos',
+  },
+  setNames: { gozosos: 'Gozosos', luminosos: 'Luminosos', dolorosos: 'Dolorosos', gloriosos: 'Gloriosos' },
+  palettes: { azul: 'Azul', rosa: 'Rosa', oliva: 'Oliva', vino: 'Vino' },
+  motives: {
+    dia: { name: 'Rosario del día', note: 'Las oraciones tradicionales' },
+    difuntos: { name: 'Por los difuntos', note: 'Por quienes ya partieron' },
+    enfermos: { name: 'Por los enfermos', note: 'Termina con Bajo tu amparo' },
+    familia: { name: 'Por la familia', note: 'Termina con el Acordaos' },
+  },
+  ordinals: [
+    'Primer misterio',
+    'Segundo misterio',
+    'Tercer misterio',
+    'Cuarto misterio',
+    'Quinto misterio',
+  ],
+  mysteries: {
+    gozosos: [
+      'La Encarnación del Hijo de Dios',
+      'La Visitación de María a su prima Isabel',
+      'El Nacimiento de Jesús en Belén',
+      'La Presentación de Jesús en el Templo',
+      'El Niño Jesús perdido y hallado en el Templo',
+    ],
+    dolorosos: [
+      'La Oración de Jesús en el Huerto',
+      'La Flagelación del Señor',
+      'La Coronación de espinas',
+      'Jesús carga con la Cruz',
+      'La Crucifixión y muerte del Señor',
+    ],
+    gloriosos: [
+      'La Resurrección del Señor',
+      'La Ascensión del Señor al cielo',
+      'La venida del Espíritu Santo',
+      'La Asunción de María al cielo',
+      'La Coronación de María como Reina',
+    ],
+    luminosos: [
+      'El Bautismo de Jesús en el Jordán',
+      'Las bodas de Caná',
+      'El anuncio del Reino de Dios',
+      'La Transfiguración',
+      'La institución de la Eucaristía',
+    ],
+  },
+  verses: {
+    gozosos: [
+      {
+        quote:
+          'Sábete que has de concebir en tu seno, y parirás un hijo, á quien pondrás por nombre Jesús.',
+        ref: 'Lucas 1, 31',
+        summary: 'El ángel anuncia a María que será la madre de Jesús.',
+      },
+      {
+        quote: 'Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre.',
+        ref: 'Lucas 1, 42',
+        summary: 'Isabel recibe a María y reconoce al Hijo que lleva.',
+      },
+      {
+        quote: 'Y parió á su Hijo primogénito…',
+        ref: 'Lucas 2, 7',
+        summary:
+          'Jesús nace en Belén y es acostado en un pesebre, porque no había lugar para ellos.',
+      },
+      {
+        quote: 'Cumplido asimismo el tiempo de la purificación de la madre…',
+        ref: 'Lucas 2, 22',
+        summary: 'María y José llevan al Niño a Jerusalén para presentarlo al Señor.',
+      },
+      {
+        quote: 'Y al cabo de tres días de haberle perdido…',
+        ref: 'Lucas 2, 46',
+        summary: 'Lo encuentran en el Templo, escuchando y preguntando a los maestros.',
+      },
+    ],
+    luminosos: [
+      {
+        quote: 'Éste es mi querido Hijo, en quien tengo puesta toda mi complacencia.',
+        ref: 'Mateo 3, 17',
+        summary: 'En el bautismo, el Padre presenta a Jesús como su Hijo amado.',
+      },
+      {
+        quote: 'Haced lo que él os dirá.',
+        ref: 'Juan 2, 5',
+        summary: 'María pide confiar en Jesús y hacer lo que él diga.',
+      },
+      {
+        quote:
+          'Se ha cumplido ya el tiempo, y el reino de Dios está cerca: haced penitencia, y creed al Evangelio.',
+        ref: 'Marcos 1, 15',
+        summary: 'Jesús invita a cambiar de vida y a creer en la buena noticia.',
+      },
+      {
+        quote:
+          'Se transfiguró en su presencia. De modo que su rostro se puso resplandeciente como el sol…',
+        ref: 'Mateo 17, 2',
+        summary: 'Jesús deja ver su gloria ante sus discípulos.',
+      },
+      {
+        quote:
+          'Tomó Jesús el pan, y le bendijo, y partió, y diósele á sus discípulos, diciendo: Tomad, y comed…',
+        ref: 'Mateo 26, 26',
+        summary: 'En la Última Cena, Jesús entrega el pan como su cuerpo.',
+      },
+    ],
+    dolorosos: [
+      {
+        quote:
+          'Padre mío, si es de tu agrado, aleja de mí este cáliz. No obstante, no se haga mi voluntad, sino la tuya.',
+        ref: 'Lucas 22, 42',
+        summary: 'En su angustia, Jesús confía en la voluntad del Padre.',
+      },
+      {
+        quote: 'Tomó entonces Pilato á Jesús, y mandó azotarle.',
+        ref: 'Juan 19, 1',
+        summary: 'Jesús sufre los azotes.',
+      },
+      {
+        quote: 'Y entretejiendo una corona de espinas, se la pusieron sobre la cabeza…',
+        ref: 'Mateo 27, 29',
+        summary: 'Los soldados se burlan de Jesús como rey.',
+      },
+      {
+        quote:
+          'Y llevando él mismo á cuestas su cruz, fué caminando hácia el sitio llamado el Calvario…',
+        ref: 'Juan 19, 17',
+        summary: 'Jesús carga su cruz hasta el Calvario.',
+      },
+      {
+        quote: 'Padre mío en tus manos encomiendo mi espíritu.',
+        ref: 'Lucas 23, 46',
+        summary: 'Jesús muere entregándose al Padre.',
+      },
+    ],
+    gloriosos: [
+      {
+        quote: 'Jesús no está aquí, sino que resucitó…',
+        ref: 'Lucas 24, 6',
+        summary: 'Las mujeres reciben la noticia: Jesús está vivo.',
+      },
+      {
+        quote: '',
+        ref: 'Hechos 1, 9',
+        summary: 'Jesús es elevado al cielo a la vista de sus discípulos, y una nube lo oculta.',
+      },
+      {
+        quote: '',
+        ref: 'Hechos 2, 4',
+        summary: 'Todos quedan llenos del Espíritu Santo y comienzan a hablar en otras lenguas.',
+      },
+      {
+        quote:
+          'Porque ha hecho en mí cosas grandes aquel que es todopoderoso, cuyo nombre es santo…',
+        ref: 'Lucas 1, 49',
+        summary:
+          'María alaba a Dios. La Asunción no se narra en la Biblia; este texto acompaña la meditación.',
+      },
+      {
+        quote:
+          'En esto apareció un gran prodigio en el cielo, una mujer vestida del sol, y la luna debajo de sus pies…',
+        ref: 'Apocalipsis 12, 1',
+        summary: 'La tradición ve en esta imagen a María coronada como Reina.',
+      },
+    ],
+  },
+  prayers: {
+    cross:
+      'Por la señal de la santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro.\nEn el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.',
+    creed:
+      'Creo en Dios, Padre todopoderoso, creador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén.',
+    our: 'Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo.\nDanos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.',
+    hail: 'Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.\nSanta María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.',
+    glory:
+      'Gloria al Padre, y al Hijo, y al Espíritu Santo.\nComo era en el principio, ahora y siempre, por los siglos de los siglos. Amén.',
+    salve:
+      'Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. Oh clementísima, oh piadosa, oh dulce Virgen María.',
+    amparo:
+      'Bajo tu amparo nos acogemos, santa Madre de Dios; no deseches las súplicas que te dirigimos en nuestras necesidades; antes bien, líbranos siempre de todo peligro, oh Virgen gloriosa y bendita. Amén.',
+    memorare:
+      'Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorando vuestra asistencia y reclamando vuestro socorro, haya sido abandonado de vos. Animado con esta confianza, a vos también acudo, oh Madre, Virgen de las vírgenes; y gimiendo bajo el peso de mis pecados me atrevo a comparecer ante vuestra presencia soberana. No desechéis mis súplicas, antes bien, escuchadlas y acogedlas benignamente. Amén.',
+    amen: 'En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.',
+  },
+  titles: {
+    cross: 'Señal de la Cruz',
+    creed: 'Credo',
+    our: 'Padre Nuestro',
+    hail: 'Ave María',
+    of: ' de ',
+    glory: 'Gloria',
+    salve: 'La Salve',
+    litany: 'Letanías ',
+    amparo: 'Bajo tu amparo',
+    memorare: 'Acordaos',
+    amen: 'Amén',
+  },
+  sections: { start: 'Inicio', end: 'Final', sick: 'Por los enfermos', family: 'Por la familia' },
+  jaculatories: {
+    fatima: {
+      title: 'Oh Jesús mío',
+      text: 'Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia.',
+    },
+    maria: {
+      title: 'María, Madre de gracia',
+      text: 'María, Madre de gracia, Madre de misericordia, defiéndenos de nuestros enemigos y ampáranos ahora y en la hora de nuestra muerte. Amén.',
+    },
+    corazon: { title: 'Sagrado Corazón', text: 'Sagrado Corazón de Jesús, en vos confío.' },
+    inmaculada: {
+      title: 'Sin pecado concebida',
+      text: 'Oh María, sin pecado concebida, rogad por nosotros que recurrimos a vos.',
+    },
+    descanso: {
+      title: 'Descanso eterno',
+      text: 'Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua.\nQue descansen en paz. Amén.',
+    },
+    piadoso: {
+      title: 'Piadoso Señor Jesús',
+      text: 'Piadoso Señor Jesús, dales el descanso eterno.',
+    },
+    salud: {
+      title: 'Salud de los enfermos',
+      text: 'María, salud de los enfermos, ruega por nosotros.',
+    },
+    jjm: {
+      title: 'Jesús, José y María',
+      text: 'Jesús, José y María, os doy el corazón y el alma mía.',
+    },
+    reina: { title: 'Reina de la familia', text: 'Reina de la familia, ruega por nosotros.' },
+  },
+  litanies: [
+    {
+      response: 'Responde como se indica',
+      lines: [
+        'Señor, ten piedad.',
+        'Cristo, ten piedad.',
+        'Señor, ten piedad.',
+        'Cristo, óyenos.',
+        'Cristo, escúchanos.',
+        '',
+        'A cada una: ten piedad de nosotros',
+        'Dios, Padre celestial.',
+        'Dios, Hijo, Redentor del mundo.',
+        'Dios, Espíritu Santo.',
+        'Santísima Trinidad, un solo Dios.',
+      ],
+    },
+    {
+      response: 'Responde: ruega por nosotros',
+      lines: [
+        'Santa María',
+        'Santa Madre de Dios',
+        'Santa Virgen de las Vírgenes',
+        'Madre de Cristo',
+        'Madre de la Iglesia',
+        'Madre de la misericordia',
+        'Madre de la divina gracia',
+        'Madre de la esperanza',
+        'Madre purísima',
+        'Madre castísima',
+        'Madre siempre virgen',
+        'Madre inmaculada',
+        'Madre amable',
+        'Madre admirable',
+        'Madre del buen consejo',
+        'Madre del Creador',
+        'Madre del Salvador',
+      ],
+    },
+    {
+      response: 'Responde: ruega por nosotros',
+      lines: [
+        'Virgen prudentísima',
+        'Virgen digna de veneración',
+        'Virgen digna de alabanza',
+        'Virgen poderosa',
+        'Virgen clemente',
+        'Virgen fiel',
+        'Espejo de justicia',
+        'Trono de sabiduría',
+        'Causa de nuestra alegría',
+        'Vaso espiritual',
+        'Vaso digno de honor',
+        'Vaso de insigne devoción',
+      ],
+    },
+    {
+      response: 'Responde: ruega por nosotros',
+      lines: [
+        'Rosa mística',
+        'Torre de David',
+        'Torre de marfil',
+        'Casa de oro',
+        'Arca de la Alianza',
+        'Puerta del cielo',
+        'Estrella de la mañana',
+        'Salud de los enfermos',
+        'Refugio de los pecadores',
+        'Consuelo de los migrantes',
+        'Consoladora de los afligidos',
+        'Auxilio de los cristianos',
+      ],
+    },
+    {
+      response: 'Responde: ruega por nosotros',
+      lines: [
+        'Reina de los Ángeles',
+        'Reina de los Patriarcas',
+        'Reina de los Profetas',
+        'Reina de los Apóstoles',
+        'Reina de los Mártires',
+        'Reina de los Confesores',
+        'Reina de las Vírgenes',
+        'Reina de todos los Santos',
+        'Reina concebida sin pecado original',
+        'Reina asunta a los cielos',
+        'Reina del Santísimo Rosario',
+        'Reina de la familia',
+        'Reina de la paz',
+      ],
+    },
+    {
+      response: 'Conclusión',
+      lines: [
+        'Cordero de Dios, que quitas el pecado del mundo, perdónanos, Señor.',
+        'Cordero de Dios, que quitas el pecado del mundo, escúchanos, Señor.',
+        'Cordero de Dios, que quitas el pecado del mundo, ten misericordia de nosotros.',
+        '',
+        'V. Ruega por nosotros, santa Madre de Dios.',
+        'R. Para que seamos dignos de alcanzar las promesas de Cristo.',
+        '',
+        'Oremos. Te rogamos, Señor, que nos concedas a nosotros, tus siervos, gozar de perpetua salud de alma y cuerpo y, por la gloriosa intercesión de la bienaventurada Virgen María, vernos libres de las tristezas presentes y disfrutar de las alegrías eternas. Por Cristo nuestro Señor. Amén.',
+      ],
+    },
+  ],
+};
