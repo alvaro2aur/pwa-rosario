@@ -30,6 +30,7 @@ export const en: Content = {
     textSize: 'Text size',
     sizes: { normal: 'Normal', large: 'Large', xlarge: 'Extra large' },
     artSearch: 'Find the painting on Wikimedia',
+    versesNote: '',
   },
   days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
   sets: {

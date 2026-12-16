@@ -31,7 +31,9 @@ type UiText =
   | 'title' | 'today' | 'start' | 'resume' | 'motiveTitle' | 'cont' | 'litanyOpt' | 'home'
   | 'audioTitle' | 'config' | 'language' | 'colors' | 'jacTitle' | 'jacHelp' | 'done'
   | 'hide' | 'show' | 'finish' | 'next' | 'back' | 'rosary' | 'mysteriesLabel'
-  | 'mysteriesToday' | 'appearance' | 'textSize' | 'artSearch';
+  | 'mysteriesToday' | 'appearance' | 'textSize' | 'artSearch'
+  /** Origen de las citas bíblicas. Vacío donde no haya citas. */
+  | 'versesNote';
 
 type PrayerId =
   | 'cross' | 'creed' | 'our' | 'hail' | 'glory' | 'salve' | 'amparo' | 'memorare' | 'amen';

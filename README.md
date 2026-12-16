@@ -32,7 +32,7 @@ El contenido de `dist/` también sirve en cualquier otro hosting estático con H
 
 ## Contenido pendiente
 
-- Citas bíblicas: todas en inglés y portugués; en español, Hechos 1, 9 y 2, 4 (`quote` vacío).
+- Citas bíblicas: todas en inglés y portugués (`quote` vacío). Las de español son una adaptación propia de la traducción de Félix Torres Amat; falta que las revise un sacerdote.
 - Pinturas: las 20 (`image` vacío). Revisar la licencia de cada archivo.
 - Audios de reflexión: el reproductor aparece solo donde haya uno.
 - Revisión de las oraciones en los tres idiomas.

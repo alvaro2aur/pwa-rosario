@@ -30,6 +30,7 @@ export const pt: Content = {
     textSize: 'Tamanho da letra',
     sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muito grande' },
     artSearch: 'Procurar a pintura na Wikimedia',
+    versesNote: '',
   },
   days: [
     'domingo',

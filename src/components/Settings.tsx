@@ -92,6 +92,8 @@ export function Settings({ content, preferences, dark, onChange, onClose }: Prop
             ))}
           </fieldset>
         ))}
+
+        {ui.versesNote && <p className="help verses-note">{ui.versesNote}</p>}
       </div>
       <div className="settings-footer">
         <button type="button" className="primary" onClick={onClose}>{ui.done}</button>

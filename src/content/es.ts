@@ -30,6 +30,7 @@ export const es: Content = {
     textSize: 'Tamaño de letra',
     sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muy grande' },
     artSearch: 'Buscar la pintura en Wikimedia',
+    versesNote: 'Citas bíblicas: adaptación propia de la traducción de Félix Torres Amat.',
   },
   days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'],
   sets: {
@@ -86,8 +87,7 @@ export const es: Content = {
   verses: {
     gozosos: [
       {
-        quote:
-          'Sábete que has de concebir en tu seno, y parirás un hijo, á quien pondrás por nombre Jesús.',
+        quote: 'Concebirás en tu seno y darás a luz un hijo, a quien pondrás por nombre Jesús.',
         ref: 'Lucas 1, 31',
         summary: 'El ángel anuncia a María que será la madre de Jesús.',
       },
@@ -97,48 +97,51 @@ export const es: Content = {
         summary: 'Isabel recibe a María y reconoce al Hijo que lleva.',
       },
       {
-        quote: 'Y parió á su Hijo primogénito…',
+        quote:
+          'Dio a luz a su Hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar para ellos en la posada.',
         ref: 'Lucas 2, 7',
         summary:
           'Jesús nace en Belén y es acostado en un pesebre, porque no había lugar para ellos.',
       },
       {
-        quote: 'Cumplido asimismo el tiempo de la purificación de la madre…',
+        quote:
+          'Cuando se cumplió el tiempo de la purificación, según la ley de Moisés, llevaron al niño a Jerusalén para presentarlo al Señor.',
         ref: 'Lucas 2, 22',
         summary: 'María y José llevan al Niño a Jerusalén para presentarlo al Señor.',
       },
       {
-        quote: 'Y al cabo de tres días de haberle perdido…',
+        quote:
+          'Al cabo de tres días lo encontraron en el Templo, sentado en medio de los maestros, escuchándolos y haciéndoles preguntas.',
         ref: 'Lucas 2, 46',
         summary: 'Lo encuentran en el Templo, escuchando y preguntando a los maestros.',
       },
     ],
     luminosos: [
       {
-        quote: 'Éste es mi querido Hijo, en quien tengo puesta toda mi complacencia.',
+        quote: 'Este es mi Hijo querido, en quien tengo puesta toda mi complacencia.',
         ref: 'Mateo 3, 17',
         summary: 'En el bautismo, el Padre presenta a Jesús como su Hijo amado.',
       },
       {
-        quote: 'Haced lo que él os dirá.',
+        quote: 'Hagan lo que él les diga.',
         ref: 'Juan 2, 5',
         summary: 'María pide confiar en Jesús y hacer lo que él diga.',
       },
       {
         quote:
-          'Se ha cumplido ya el tiempo, y el reino de Dios está cerca: haced penitencia, y creed al Evangelio.',
+          'Se ha cumplido el tiempo y el reino de Dios está cerca: conviértanse y crean en el Evangelio.',
         ref: 'Marcos 1, 15',
         summary: 'Jesús invita a cambiar de vida y a creer en la buena noticia.',
       },
       {
         quote:
-          'Se transfiguró en su presencia. De modo que su rostro se puso resplandeciente como el sol…',
+          'Se transfiguró delante de ellos: su rostro resplandeció como el sol y sus vestidos se volvieron blancos como la luz.',
         ref: 'Mateo 17, 2',
         summary: 'Jesús deja ver su gloria ante sus discípulos.',
       },
       {
         quote:
-          'Tomó Jesús el pan, y le bendijo, y partió, y diósele á sus discípulos, diciendo: Tomad, y comed…',
+          'Jesús tomó el pan, lo bendijo, lo partió y lo dio a sus discípulos, diciendo: “Tomen y coman: esto es mi cuerpo”.',
         ref: 'Mateo 26, 26',
         summary: 'En la Última Cena, Jesús entrega el pan como su cuerpo.',
       },
@@ -146,58 +149,60 @@ export const es: Content = {
     dolorosos: [
       {
         quote:
-          'Padre mío, si es de tu agrado, aleja de mí este cáliz. No obstante, no se haga mi voluntad, sino la tuya.',
+          'Padre, si quieres, aleja de mí este cáliz; pero no se haga mi voluntad, sino la tuya.',
         ref: 'Lucas 22, 42',
         summary: 'En su angustia, Jesús confía en la voluntad del Padre.',
       },
       {
-        quote: 'Tomó entonces Pilato á Jesús, y mandó azotarle.',
+        quote: 'Entonces Pilato tomó a Jesús y mandó azotarlo.',
         ref: 'Juan 19, 1',
         summary: 'Jesús sufre los azotes.',
       },
       {
-        quote: 'Y entretejiendo una corona de espinas, se la pusieron sobre la cabeza…',
+        quote:
+          'Trenzaron una corona de espinas, se la pusieron en la cabeza y le colocaron una caña en la mano derecha. Se arrodillaban ante él y se burlaban, diciendo: “¡Salve, rey de los judíos!”.',
         ref: 'Mateo 27, 29',
         summary: 'Los soldados se burlan de Jesús como rey.',
       },
       {
         quote:
-          'Y llevando él mismo á cuestas su cruz, fué caminando hácia el sitio llamado el Calvario…',
+          'Cargando él mismo con su cruz, salió hacia el lugar llamado Calvario, en hebreo Gólgota.',
         ref: 'Juan 19, 17',
         summary: 'Jesús carga su cruz hasta el Calvario.',
       },
       {
-        quote: 'Padre mío en tus manos encomiendo mi espíritu.',
+        quote: 'Padre, en tus manos encomiendo mi espíritu.',
         ref: 'Lucas 23, 46',
         summary: 'Jesús muere entregándose al Padre.',
       },
     ],
     gloriosos: [
       {
-        quote: 'Jesús no está aquí, sino que resucitó…',
+        quote: 'No está aquí: ha resucitado.',
         ref: 'Lucas 24, 6',
         summary: 'Las mujeres reciben la noticia: Jesús está vivo.',
       },
       {
-        quote: '',
+        quote:
+          'Dicho esto, se fue elevando a la vista de ellos, hasta que una nube lo ocultó a sus ojos.',
         ref: 'Hechos 1, 9',
         summary: 'Jesús es elevado al cielo a la vista de sus discípulos, y una nube lo oculta.',
       },
       {
-        quote: '',
+        quote:
+          'Todos quedaron llenos del Espíritu Santo y comenzaron a hablar en diversas lenguas, según el Espíritu les concedía expresarse.',
         ref: 'Hechos 2, 4',
         summary: 'Todos quedan llenos del Espíritu Santo y comienzan a hablar en otras lenguas.',
       },
       {
-        quote:
-          'Porque ha hecho en mí cosas grandes aquel que es todopoderoso, cuyo nombre es santo…',
+        quote: 'El Todopoderoso ha hecho en mí cosas grandes; su nombre es santo.',
         ref: 'Lucas 1, 49',
         summary:
           'María alaba a Dios. La Asunción no se narra en la Biblia; este texto acompaña la meditación.',
       },
       {
         quote:
-          'En esto apareció un gran prodigio en el cielo, una mujer vestida del sol, y la luna debajo de sus pies…',
+          'Apareció en el cielo un gran prodigio: una mujer vestida del sol, con la luna bajo sus pies y una corona de doce estrellas sobre su cabeza.',
         ref: 'Apocalipsis 12, 1',
         summary: 'La tradición ve en esta imagen a María coronada como Reina.',
       },
