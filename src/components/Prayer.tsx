@@ -89,10 +89,12 @@ function Meditation({ ui, lang, set, mystery: { index, verse } }: MeditationProp
           <audio key={audio} controls preload="none" src={`${import.meta.env.BASE_URL}${audio}`} />
         </div>
       )}
-      <figure className="painting">
-        {painting.image && <img src={`${import.meta.env.BASE_URL}${painting.image}`} alt="" />}
-        <figcaption>{caption}</figcaption>
-      </figure>
+      {painting.image && (
+        <figure className="painting">
+          <img src={`${import.meta.env.BASE_URL}${painting.image}`} alt="" />
+          <figcaption>{caption}</figcaption>
+        </figure>
+      )}
     </>
   );
 }

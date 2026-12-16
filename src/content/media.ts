@@ -1,7 +1,7 @@
 import type { Lang, SetKey } from './types';
 
 export interface Painting extends Record<Lang, { artist: string; title: string }> {
-  /** Ruta dentro de public/, p. ej. 'pinturas/anunciacion.webp'. Vacío: se muestra solo el enlace. */
+  /** Ruta dentro de public/, p. ej. 'pinturas/anunciacion.webp'. Vacío: no se muestra la pintura ni su nombre. */
   image: string;
 }
 
