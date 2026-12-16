@@ -5,6 +5,7 @@ import {
 import { JACULATORIES_BY_MOTIVE } from '../lib/mysteries';
 import type { Preferences } from '../lib/storage';
 import { paletteColor } from '../lib/theme';
+import { PAGES, PAGE_IDS } from '../pages/meta';
 import { CheckRow, LanguagePicker, Segmented } from './controls';
 
 interface Props {
@@ -92,6 +93,13 @@ export function Settings({ content, preferences, dark, onChange, onClose }: Prop
             ))}
           </fieldset>
         ))}
+
+        {preferences.lang === 'es' && (
+          <nav className="pages-nav" aria-labelledby="pages-title">
+            <h3 id="pages-title">Para saber más</h3>
+            {PAGE_IDS.map((id) => <a key={id} href={PAGES[id].path}>{PAGES[id].name}</a>)}
+          </nav>
+        )}
 
         {ui.versesNote && <p className="help verses-note">{ui.versesNote}</p>}
       </div>

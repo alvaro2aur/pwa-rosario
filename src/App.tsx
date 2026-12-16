@@ -5,11 +5,13 @@ import { Prayer } from './components/Prayer';
 import { RosaryView } from './components/RosaryView';
 import { Settings } from './components/Settings';
 import { Welcome } from './components/Welcome';
+import { readEntry } from './lib/entry';
 import { useFreeSpace, useMediaQuery, useToday, useWakeLock } from './lib/hooks';
 import { setForDay } from './lib/mysteries';
 import { buildSteps, relocate, type Step } from './lib/steps';
 import { loadPreferences, loadSession, savePreferences, saveSession, type Preferences } from './lib/storage';
 import { applyTheme } from './lib/theme';
+import { HOME } from './pages/meta';
 import { usePager } from './lib/usePager';
 
 /** Pantallas antes de la primera oración: bienvenida y motivo. */
@@ -25,10 +27,14 @@ const layer = (opacity: number): CSSProperties => ({
 });
 
 export function App() {
-  const [preferences, setPreferences] = useState(() => loadPreferences(navigator.language));
+  const [entry] = useState(() => readEntry(location.hash));
+  const [preferences, setPreferences] = useState(() => {
+    const saved = loadPreferences(navigator.language);
+    return entry?.litany ? { ...saved, litany: true } : saved;
+  });
   const [settingsOpen, setSettingsOpen] = useState(false);
-  const [motive, setMotive] = useState<Motive>('dia');
-  const [chosenSet, setChosenSet] = useState<SetKey | null>(null);
+  const [motive, setMotive] = useState<Motive>(entry?.motive ?? 'dia');
+  const [chosenSet, setChosenSet] = useState<SetKey | null>(entry?.set ?? null);
   // Misterios fijados al empezar, para que no cambien si el rezo pasa de medianoche.
   const [prayingSet, setPrayingSet] = useState<SetKey | null>(null);
   const [session, setSession] = useState(loadSession);
@@ -62,8 +68,14 @@ export function App() {
   useLayoutEffect(() => applyTheme(palette, dark, textSize), [palette, dark, textSize]);
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = content.ui.title;
+    document.title = lang === 'es' ? HOME.title : content.ui.title;
   }, [lang, content]);
+  // Quien llega con algo elegido empieza en la pantalla donde se ve esa elección.
+  useLayoutEffect(() => {
+    if (!entry) return;
+    history.replaceState(null, '', location.pathname);
+    jump(1);
+  }, [entry, jump]);
   useEffect(() => savePreferences(preferences), [preferences]);
   useEffect(() => saveSession(session), [session]);
 

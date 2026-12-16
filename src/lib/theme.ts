@@ -31,11 +31,14 @@ const FONT_SCALE: Record<TextSize, string> = { normal: '100%', large: '118%', xl
 export const paletteColor = (palette: PaletteId, dark: boolean) =>
   TONES[palette][dark ? 'dark' : 'light'].accent;
 
-export function applyTheme(palette: PaletteId, dark: boolean, textSize: TextSize): void {
-  const root = document.documentElement;
-  const colors = dark
+export const themeColors = (palette: PaletteId, dark: boolean) =>
+  dark
     ? { ...BASE.dark, on: TONES[palette].dark.bg, ...TONES[palette].dark }
     : { ...BASE.light, ...TONES[palette].light };
+
+export function applyTheme(palette: PaletteId, dark: boolean, textSize: TextSize): void {
+  const root = document.documentElement;
+  const colors = themeColors(palette, dark);
   for (const [name, value] of Object.entries(colors)) root.style.setProperty(`--${name}`, value);
   root.style.colorScheme = dark ? 'dark' : 'light';
   root.style.fontSize = FONT_SCALE[textSize];

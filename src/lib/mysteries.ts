@@ -1,6 +1,7 @@
 import type { JaculatoryId, Motive, SetKey } from '../content';
 
-const BY_DAY: SetKey[] = [
+/** Misterios de cada día. Empieza en domingo, como Date.getDay(). */
+export const BY_DAY: SetKey[] = [
   'gloriosos', 'gozosos', 'dolorosos', 'gloriosos', 'luminosos', 'dolorosos', 'gozosos',
 ];
 

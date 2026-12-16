@@ -19,7 +19,7 @@ Se publica en https://rosario.urdalab.dev con Cloudflare (Workers, solo archivos
 - Comando de compilación: `npm run build`
 - Comando de despliegue: `npx wrangler deploy`
 
-El contenido de `dist/` también sirve en cualquier otro hosting estático con HTTPS.
+El contenido de `dist/` también sirve en cualquier otro hosting estático con HTTPS, en la raíz de un dominio. Si cambia el dominio, se cambia también en `src/pages/meta.ts` y `public/robots.txt`.
 
 ## Dónde está cada cosa
 
@@ -29,6 +29,8 @@ El contenido de `dist/` también sirve en cualquier otro hosting estático con H
 - `src/lib/mysteries.ts`: misterios de cada día y jaculatorias de cada motivo.
 - `src/lib/theme.ts`: colores y tamaños de letra.
 - `src/components/`: las pantallas.
+- `src/pages/`: las páginas en español para el buscador (cómo rezar, misterios dolorosos, letanías y difuntos). Se convierten en HTML al compilar; su dirección, título y descripción están en `meta.ts`. Cada una tiene además su carpeta con un `index.html` en la raíz.
+- `public/compartir.png`: la imagen que aparece al compartir un enlace.
 
 ## Contenido pendiente
 
