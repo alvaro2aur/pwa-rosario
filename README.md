@@ -14,7 +14,7 @@ npm run preview   # revisar la versión final
 
 ## Publicación
 
-Se publica en Cloudflare (Workers, solo archivos estáticos), según `wrangler.jsonc`. Con el repositorio conectado en el panel de Cloudflare, cada `git push` a `main` actualiza la web:
+Se publica en https://rosario.urdalab.dev con Cloudflare (Workers, solo archivos estáticos), según `wrangler.jsonc`. Con el repositorio conectado en el panel de Cloudflare, cada `git push` a `main` actualiza la web:
 
 - Comando de compilación: `npm run build`
 - Comando de despliegue: `npx wrangler deploy`

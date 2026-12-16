@@ -3,5 +3,9 @@
   // "name" debe coincidir con el nombre del proyecto en el panel de Cloudflare.
   "name": "rosario",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist" },
+  // Única dirección pública: sin copias en workers.dev.
+  "routes": [{ "pattern": "rosario.urdalab.dev", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
 }
