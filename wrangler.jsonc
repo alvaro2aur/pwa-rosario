@@ -1,7 +1,7 @@
 {
   // Publicación en Cloudflare: solo archivos estáticos, sin código de servidor.
   // "name" debe coincidir con el nombre del proyecto en el panel de Cloudflare.
-  "name": "pwa-rosario",
+  "name": "rosario",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./dist" }
 }
