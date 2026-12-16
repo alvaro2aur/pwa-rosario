@@ -30,7 +30,7 @@ export type TextSize = (typeof TEXT_SIZES)[number];
 type UiText =
   | 'title' | 'today' | 'start' | 'resume' | 'motiveTitle' | 'cont' | 'litanyOpt' | 'home'
   | 'audioTitle' | 'config' | 'about' | 'language' | 'colors' | 'jacTitle' | 'jacHelp' | 'done'
-  | 'hide' | 'show' | 'finish' | 'next' | 'back' | 'rosary' | 'mysteriesLabel'
+  | 'hide' | 'show' | 'finish' | 'next' | 'nextMystery' | 'closing' | 'back' | 'rosary' | 'mysteriesLabel'
   | 'mysteriesToday' | 'appearance' | 'textSize'
   /** Origen de las citas bíblicas. Vacío donde no haya citas. */
   | 'versesNote';

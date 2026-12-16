@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { content, LANGS, MOTIVES, SETS } from '../content';
 import { JACULATORIES_BY_MOTIVE, setForDay } from './mysteries';
-import { buildSteps, relocate, type RosaryOptions } from './steps';
+import { buildSteps, nextStop, relocate, type RosaryOptions } from './steps';
 
 const base: RosaryOptions = { set: 'gozosos', motive: 'dia', jaculatories: ['fatima'], litany: false };
 const build = (options: Partial<RosaryOptions> = {}, lang: 'es' | 'en' | 'pt' = 'es') =>
@@ -43,6 +43,21 @@ describe('pasos del rosario', () => {
     expect(build({ motive: 'familia' }).at(-2)?.id).toBe('end-memorare');
     expect(build().at(-2)?.id).toBe('end-salve');
   });
+});
+
+it('salta de un misterio a otro y, al final, a la salve', () => {
+  const steps = build({ litany: true });
+  const from = (id: string) => {
+    const stop = nextStop(steps, indexOf(steps, id));
+    return stop === null ? null : steps[stop].id;
+  };
+  expect(from('start-cross')).toBe('m1-word');
+  expect(from('m1-word')).toBe('m2-word');
+  expect(from('m2-hail-4')).toBe('m3-word');
+  expect(from('m4-jac-fatima')).toBe('m5-word');
+  expect(from('m5-hail-10')).toBe('end-salve');
+  expect(from('end-salve')).toBeNull();
+  expect(from('end-litany-2')).toBeNull();
 });
 
 describe('relocate', () => {

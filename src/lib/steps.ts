@@ -102,6 +102,15 @@ export function buildSteps(content: Content, options: RosaryOptions): Step[] {
 }
 
 /**
+ * Posición del siguiente misterio o, después del quinto, de las oraciones finales.
+ * Sirve a quien reza con un rosario en la mano y no marca cada avemaría.
+ */
+export function nextStop(steps: Step[], index: number): number | null {
+  const found = steps.findIndex((step, i) => i > index && (step.mystery || step.id === 'end-salve'));
+  return found < 0 ? null : found;
+}
+
+/**
  * Encuentra en `next` el paso que se estaba rezando en `previous[index]`.
  * Si ya no existe, se queda en el anterior más cercano que siga en la lista.
  */

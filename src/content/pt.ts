@@ -21,6 +21,8 @@ export const pt: Content = {
     show: 'Mostrar oração',
     finish: 'Terminar',
     next: 'Seguinte',
+    nextMystery: 'Próximo mistério',
+    closing: 'Orações finais',
     rosary: 'Rosário com uma imagem da Virgem ao centro',
     back: 'Anterior',
     resume: 'Continuar o rosário',

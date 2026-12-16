@@ -10,7 +10,7 @@ import { Welcome } from './components/Welcome';
 import { readEntry } from './lib/entry';
 import { useFreeSpace, useMediaQuery, useToday, useWakeLock } from './lib/hooks';
 import { setForDay } from './lib/mysteries';
-import { buildSteps, relocate, type Step } from './lib/steps';
+import { buildSteps, nextStop, relocate, type Step } from './lib/steps';
 import { loadPreferences, loadSession, savePreferences, saveSession, type Preferences } from './lib/storage';
 import { applyTheme } from './lib/theme';
 import { HOME } from './pages/meta';
@@ -58,6 +58,7 @@ export function App() {
   const cursor = Math.max(0, Math.min(steps.length - 1, position - INTRO));
   const index = Math.round(cursor);
   const current = steps[index];
+  const stop = nextStop(steps, index);
   const isLast = index === steps.length - 1;
 
   const frame = useRef<HTMLDivElement>(null);
@@ -224,6 +225,8 @@ export function App() {
               motiveName={content.motives[motive].name} hideRepeated={preferences.hideRepeated}
               onToggleText={() => change({ hideRepeated: !preferences.hideRepeated })}
               onHome={() => jump(0)} onBack={() => turn(-1)} onNext={next}
+              stop={stop === null ? null : steps[stop]}
+              onStop={() => { if (stop !== null) jump(INTRO + stop); }}
             />
           </div>
 

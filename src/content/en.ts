@@ -21,6 +21,8 @@ export const en: Content = {
     show: 'Show prayer',
     finish: 'Finish',
     next: 'Next',
+    nextMystery: 'Next mystery',
+    closing: 'Closing prayers',
     rosary: 'Rosary with an image of the Virgin at the center',
     back: 'Previous',
     resume: 'Continue the Rosary',

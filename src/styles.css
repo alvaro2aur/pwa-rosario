@@ -102,6 +102,10 @@ button svg, .about svg { fill: none; stroke: currentColor; stroke-width: 1.8; st
 .panel-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
 .text { font-size: 1.125rem; line-height: 1.6; white-space: pre-line; }
 .text.long { font-size: 1rem; }
+/* La letra se limita al ancho disponible para que los dos enlaces quepan en una fila. */
+.panel-links { container-type: inline-size; display: flex; flex-wrap: wrap; justify-content: space-evenly; column-gap: 8px; flex-shrink: 0; }
+.panel-links .link { font-size: min(0.9375rem, 5.3cqi); white-space: nowrap; }
+.panel-links .skip { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-weight: 600; text-decoration: none; }
 .panel-nav { display: flex; gap: 0.5rem; flex-shrink: 0; }
 .panel-nav .primary { flex: 1; }
 .back { width: 3.25rem; height: 3.25rem; flex-shrink: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--soft); }

@@ -16,12 +16,17 @@ interface Props {
   onHome: () => void;
   onBack: () => void;
   onNext: () => void;
+  /** Siguiente misterio u oraciones finales. Vacío cuando ya no queda ninguno. */
+  stop: Step | null;
+  onStop: () => void;
 }
 
 export function Prayer(props: Props) {
-  const { content, step } = props;
+  const { content, step, stop } = props;
   const { ui } = content;
   const collapsed = !!step.repeated && props.hideRepeated;
+  const stopLabel = !stop?.mystery ? ui.closing
+    : stop.mystery.index === 0 ? content.ordinals[0] : ui.nextMystery;
   const body = useRef<HTMLDivElement>(null);
 
   // El mismo panel muestra todas las oraciones: cada una empieza desde arriba.
@@ -47,10 +52,20 @@ export function Prayer(props: Props) {
             </div>
           )}
         </div>
-        {step.repeated && (
-          <button type="button" className="link" onClick={props.onToggleText}>
-            {props.hideRepeated ? ui.show : ui.hide}
-          </button>
+        {(step.repeated || stop) && (
+          <div className="panel-links">
+            {step.repeated && (
+              <button type="button" className="link" onClick={props.onToggleText}>
+                {props.hideRepeated ? ui.show : ui.hide}
+              </button>
+            )}
+            {stop && (
+              <button type="button" className="link skip" onClick={props.onStop}>
+                {stopLabel}
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M6 5l6 6 6-6M6 13l6 6 6-6" /></svg>
+              </button>
+            )}
+          </div>
         )}
         <div className="panel-nav">
           <button type="button" className="back" aria-label={ui.back} onClick={props.onBack}>
