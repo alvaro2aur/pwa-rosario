@@ -29,7 +29,6 @@ export const es: Content = {
     themes: { auto: 'Automático', light: 'Claro', dark: 'Oscuro' },
     textSize: 'Tamaño de letra',
     sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muy grande' },
-    artSearch: 'Buscar la pintura en Wikimedia',
     versesNote: 'Citas bíblicas: adaptación propia de la traducción de Félix Torres Amat.',
   },
   days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'],

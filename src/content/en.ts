@@ -29,7 +29,6 @@ export const en: Content = {
     themes: { auto: 'Automatic', light: 'Light', dark: 'Dark' },
     textSize: 'Text size',
     sizes: { normal: 'Normal', large: 'Large', xlarge: 'Extra large' },
-    artSearch: 'Find the painting on Wikimedia',
     versesNote: '',
   },
   days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],

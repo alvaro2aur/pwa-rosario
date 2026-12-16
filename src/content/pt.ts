@@ -29,7 +29,6 @@ export const pt: Content = {
     themes: { auto: 'Automático', light: 'Claro', dark: 'Escuro' },
     textSize: 'Tamanho da letra',
     sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muito grande' },
-    artSearch: 'Procurar a pintura na Wikimedia',
     versesNote: '',
   },
   days: [

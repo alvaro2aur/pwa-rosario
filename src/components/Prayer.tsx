@@ -76,7 +76,6 @@ function Meditation({ ui, lang, set, mystery: { index, verse } }: MeditationProp
   const painting = paintings[set][index];
   const audio = audios[lang][set]?.[index];
   const caption = `${painting[lang].title}, ${painting[lang].artist}`;
-  const search = new URLSearchParams({ search: `${painting.en.artist} ${painting.en.title}` });
   return (
     <>
       <figure className="verse">
@@ -92,14 +91,7 @@ function Meditation({ ui, lang, set, mystery: { index, verse } }: MeditationProp
       )}
       <figure className="painting">
         {painting.image && <img src={`${import.meta.env.BASE_URL}${painting.image}`} alt="" />}
-        <figcaption>
-          {caption}
-          {!painting.image && (
-            <a href={`https://commons.wikimedia.org/w/index.php?${search}`} target="_blank" rel="noopener noreferrer">
-              {ui.artSearch}
-            </a>
-          )}
-        </figcaption>
+        <figcaption>{caption}</figcaption>
       </figure>
     </>
   );
