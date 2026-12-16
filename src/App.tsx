@@ -1,5 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { content as allContent, type Motive, type SetKey } from './content';
+import { About } from './components/About';
+import { SettingsIcon } from './components/controls';
 import { Intention } from './components/Intention';
 import { Prayer } from './components/Prayer';
 import { RosaryView } from './components/RosaryView';
@@ -32,7 +34,7 @@ export function App() {
     const saved = loadPreferences(navigator.language);
     return entry?.litany ? { ...saved, litany: true } : saved;
   });
-  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [dialog, setDialog] = useState<'settings' | 'about' | null>(null);
   const [motive, setMotive] = useState<Motive>(entry?.motive ?? 'dia');
   const [chosenSet, setChosenSet] = useState<SetKey | null>(entry?.set ?? null);
   // Misterios fijados al empezar, para que no cambien si el rezo pasa de medianoche.
@@ -132,7 +134,7 @@ export function App() {
   const onKey = useRef<(event: KeyboardEvent) => void>(() => {});
   useLayoutEffect(() => {
     onKey.current = (event) => {
-      if (settingsOpen || event.altKey || event.ctrlKey || event.metaKey) return;
+      if (dialog || event.altKey || event.ctrlKey || event.metaKey) return;
       const target = event.target as HTMLElement;
       const delta = ({
         ArrowRight: 1, ArrowDown: 1, PageDown: 1, ' ': 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1,
@@ -203,7 +205,7 @@ export function App() {
               resumeAt={session && session.index > 0
                 ? [content.sets[session.set], resumeStep?.title].filter(Boolean).join(' · ')
                 : null}
-              onResume={resume} onStart={() => turn(1)}
+              onResume={resume} onStart={() => turn(1)} onAbout={() => setDialog('about')}
             />
           </div>
 
@@ -226,12 +228,10 @@ export function App() {
           </div>
 
           <button
-            type="button" className="open-settings" aria-label={content.ui.config}
-            onClick={() => setSettingsOpen(true)}
+            type="button" className="corner" aria-label={content.ui.config}
+            onClick={() => setDialog('settings')}
           >
-            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
-              <path d="M4 7h10M18 7h2M4 17h2M10 17h10" /><circle cx="16" cy="7" r="2" /><circle cx="8" cy="17" r="2" />
-            </svg>
+            <SettingsIcon />
           </button>
         </div>
       </main>
@@ -240,12 +240,13 @@ export function App() {
         {Array.from({ length: steps.length + INTRO }, (_, i) => <div key={i} />)}
       </div>
 
-      {settingsOpen && (
+      {dialog === 'settings' && (
         <Settings
           content={content} preferences={preferences} dark={dark}
-          onChange={change} onClose={() => setSettingsOpen(false)}
+          onChange={change} onClose={() => setDialog(null)}
         />
       )}
+      {dialog === 'about' && <About content={content} onClose={() => setDialog(null)} />}
     </div>
   );
 }

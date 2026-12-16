@@ -6,7 +6,7 @@ button, select, input { font: inherit; color: inherit; }
 button, select, label, input { cursor: pointer; }
 button { border: 0; background: none; padding: 0; -webkit-tap-highlight-color: transparent; }
 input[type='checkbox'] { width: 1.25rem; height: 1.25rem; margin: 0; flex-shrink: 0; accent-color: var(--accent); }
-button svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+button svg, .about svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Recorrido: el contenido queda fijo y las páginas vacías marcan cada parada. */
 .pager {
@@ -22,10 +22,11 @@ button svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap
 .rosary { position: absolute; left: 0; right: 0; pointer-events: none; }
 .rosary svg { display: block; }
 .layer { position: absolute; inset: 0; }
-.open-settings {
+.corner {
   position: absolute; top: max(6px, env(safe-area-inset-top)); right: 8px; width: 44px; height: 44px;
   display: grid; place-items: center; border-radius: 50%; color: var(--soft);
 }
+.open-about { right: 52px; }
 
 .primary {
   min-height: 3.25rem; padding: 0.5rem 1.5rem; border-radius: 1.75rem;
@@ -114,18 +115,18 @@ button svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap
 .painting { margin-top: 1rem; font-size: 0.875rem; line-height: 1.4; color: var(--soft); }
 .painting img { display: block; width: 100%; max-height: 22rem; margin-bottom: 0.5rem; object-fit: contain; border-radius: 14px; }
 
-/* Configuración */
-.settings {
+/* Configuración y «Acerca de» */
+.dialog {
   width: min(100%, 34rem); max-width: none; height: 100dvh; max-height: none; margin: 0 auto; padding: 0; border: 0;
   flex-direction: column; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif;
 }
-.settings[open] { display: flex; }
-.settings::backdrop { background: rgb(0 0 0 / 45%); }
-.settings-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: calc(28px + env(safe-area-inset-top)) 24px 12px; }
-.settings-footer { padding: 12px 24px calc(20px + env(safe-area-inset-bottom)); }
-.settings-footer .primary { width: 100%; }
-.settings h2 { font-size: 1.875rem; }
-.settings h3 { margin: 1.25rem 0 0.5rem; font-size: 1rem; }
+.dialog[open] { display: flex; }
+.dialog::backdrop { background: rgb(0 0 0 / 45%); }
+.dialog-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: calc(28px + env(safe-area-inset-top)) 24px 12px; }
+.dialog-footer { padding: 12px 24px calc(20px + env(safe-area-inset-bottom)); }
+.dialog-footer .primary { width: 100%; }
+.dialog h2 { font-size: 1.875rem; }
+.dialog h3 { margin: 1.25rem 0 0.5rem; font-size: 1rem; }
 .help { margin-bottom: 1rem; font-size: 0.9375rem; line-height: 1.5; color: var(--soft); }
 .palettes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 1rem; }
 .palettes button {
@@ -143,6 +144,22 @@ legend { padding: 0 0 4px; font-size: 0.875rem; font-weight: 600; color: var(--a
 .jaculatory strong { font-size: 0.9375rem; font-weight: 500; }
 .jaculatory span span { font-size: 0.875rem; line-height: 1.45; color: var(--soft); }
 
+.about section { padding: 1.375rem 0; display: flex; flex-direction: column; gap: 0.75rem; border-top: 1px solid var(--line); line-height: 1.6; }
+.about h2 { margin-bottom: 1.375rem; line-height: 1.15; }
+.about h3 { margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 500; font-size: 1.375rem; line-height: 1.25; }
+.about h4 { margin: 0.25rem 0 0.625rem; font-size: 0.875rem; font-weight: 600; line-height: 1.2; color: var(--gold); }
+.about ol { margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.625rem; list-style: none; counter-reset: step; }
+.about li { display: flex; align-items: flex-start; gap: 0.75rem; counter-increment: step; }
+.about li::before {
+  content: counter(step); width: 1.625rem; height: 1.625rem; flex-shrink: 0; display: grid; place-items: center;
+  border-radius: 50%; background: var(--accent); color: var(--on); font-size: 0.8125rem; font-weight: 600;
+}
+.about svg { margin-left: 0.5rem; vertical-align: -4px; color: var(--accent); }
+.about dl { margin: 0; display: flex; flex-direction: column; gap: 0.875rem; }
+.about dt { font-weight: 600; }
+.about dd { margin: 0; }
+.about-note { font-size: 0.875rem; line-height: 1.5; color: var(--soft); }
+
 /* Pantallas anchas: el rosario a la izquierda y el contenido a la derecha. */
 .wide .frame { max-width: 76rem; }
 .wide .rosary { top: 4%; right: 50%; height: 92%; }
@@ -151,7 +168,7 @@ legend { padding: 0 0 4px; font-size: 0.875rem; font-weight: 600; color: var(--a
 .wide .welcome { gap: 2.5rem; }
 .wide .intention > .quiet { margin: 0 0 auto; }
 .wide .welcome h1 { font-size: 3.5rem; }
-.wide .welcome-lang { left: auto; right: 60px; }
+.wide .welcome-lang { left: auto; right: 104px; }
 .wide .prayer { justify-content: center; padding: 60px 24px 24px 0; }
 .wide .progress { position: absolute; top: 0; left: -100%; right: 0; }
 .wide .prayer-bar { position: absolute; top: 3px; left: 0; right: 0; padding-left: 0; }

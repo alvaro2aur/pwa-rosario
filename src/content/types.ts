@@ -29,7 +29,7 @@ export type TextSize = (typeof TEXT_SIZES)[number];
 
 type UiText =
   | 'title' | 'today' | 'start' | 'resume' | 'motiveTitle' | 'cont' | 'litanyOpt' | 'home'
-  | 'audioTitle' | 'config' | 'language' | 'colors' | 'jacTitle' | 'jacHelp' | 'done'
+  | 'audioTitle' | 'config' | 'about' | 'language' | 'colors' | 'jacTitle' | 'jacHelp' | 'done'
   | 'hide' | 'show' | 'finish' | 'next' | 'back' | 'rosary' | 'mysteriesLabel'
   | 'mysteriesToday' | 'appearance' | 'textSize'
   /** Origen de las citas bíblicas. Vacío donde no haya citas. */
@@ -45,12 +45,30 @@ export interface Verse {
   summary: string;
 }
 
+/** Textos de la pantalla «Acerca de la aplicación». */
+export interface AboutText {
+  installTitle: string;
+  installText: string;
+  iphone: { name: string; steps: string[] };
+  android: { name: string; steps: string[] };
+  installNote: string;
+  offlineTitle: string;
+  offlineText: string;
+  setupTitle: string;
+  mysteries: { name: string; text: string };
+  motive: { name: string; text: string };
+  settingsText: string;
+  whyTitle: string;
+  why: string[];
+}
+
 /** Todo el texto de la aplicación en un idioma. */
 export interface Content {
   ui: Record<UiText, string> & {
     themes: Record<Theme, string>;
     sizes: Record<TextSize, string>;
   };
+  about: AboutText;
   /** Empieza en domingo, como Date.getDay(). */
   days: string[];
   /** Nombre completo («Misterios gozosos») y corto («Gozosos»). */

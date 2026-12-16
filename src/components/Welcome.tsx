@@ -11,15 +11,23 @@ interface Props {
   resumeAt: string | null;
   onResume: () => void;
   onStart: () => void;
+  onAbout: () => void;
 }
 
-export function Welcome({ content, lang, onLang, today, mysteries, resumeAt, onResume, onStart }: Props) {
+export function Welcome({
+  content, lang, onLang, today, mysteries, resumeAt, onResume, onStart, onAbout,
+}: Props) {
   const { ui } = content;
   return (
     <div className="welcome">
       <div className="welcome-lang">
         <LanguagePicker label={ui.language} value={lang} onChange={onLang} />
       </div>
+      <button type="button" className="corner open-about" aria-label={ui.about} onClick={onAbout}>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" /><path d="M12 11v5.5M12 7.6v.1" />
+        </svg>
+      </button>
       <header>
         <h1>{ui.title}</h1>
         <p>{ui.today}{today}<br />{mysteries}</p>

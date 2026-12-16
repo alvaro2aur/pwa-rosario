@@ -11,6 +11,7 @@ export const pt: Content = {
     home: 'Início',
     audioTitle: 'Reflexão em áudio',
     config: 'Configurações',
+    about: 'Sobre o aplicativo',
     language: 'Idioma',
     colors: 'Cores',
     jacTitle: 'Jaculatórias',
@@ -30,6 +31,45 @@ export const pt: Content = {
     textSize: 'Tamanho da letra',
     sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muito grande' },
     versesNote: '',
+  },
+  about: {
+    installTitle: 'Criar um atalho',
+    installText: 'Coloque-o na tela do seu telefone e abra como qualquer outro aplicativo.',
+    iphone: {
+      name: 'iPhone, com Safari',
+      steps: [
+        'Abra rosario.urdalab.dev',
+        'Toque em Compartilhar',
+        'Escolha “Adicionar à Tela de Início”',
+      ],
+    },
+    android: {
+      name: 'Android, com Chrome',
+      steps: [
+        'Abra rosario.urdalab.dev',
+        'Toque no menu',
+        'Escolha “Adicionar à tela inicial” ou “Instalar”',
+      ],
+    },
+    installNote: 'O nome de cada opção pode mudar um pouco conforme o telefone.',
+    offlineTitle: 'Funciona sem internet',
+    offlineText:
+      'Abra uma vez com conexão e espere alguns segundos. Depois você pode rezar em qualquer lugar, mesmo sem internet.',
+    setupTitle: 'Do seu jeito',
+    mysteries: {
+      name: 'Mistérios do dia',
+      text: 'O aplicativo mostra os que correspondem a cada dia da semana.',
+    },
+    motive: {
+      name: 'Intenção do rosário',
+      text: 'Antes de começar, escolha sua intenção: o rosário do dia, os defuntos, os doentes ou a família. Cada uma tem suas jaculatórias.',
+    },
+    settingsText: 'Mude o idioma e as cores, acrescente a ladainha e marque quais jaculatórias quer rezar.',
+    whyTitle: 'Por que o criei',
+    why: [
+      'Sempre que queria rezar o rosário, eu procurava um guia no telefone. Encontrava páginas antigas, PDFs sem graça e anúncios que tornavam a experiência cansativa.',
+      'Por isso desenhei um aplicativo simples, fácil de usar e de configurar, para facilitar a oração. Basta deslizar a tela com o dedo.',
+    ],
   },
   days: [
     'domingo',

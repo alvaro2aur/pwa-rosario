@@ -11,6 +11,7 @@ export const en: Content = {
     home: 'Home',
     audioTitle: 'Audio reflection',
     config: 'Settings',
+    about: 'About this app',
     language: 'Language',
     colors: 'Colors',
     jacTitle: 'Short prayers',
@@ -30,6 +31,45 @@ export const en: Content = {
     textSize: 'Text size',
     sizes: { normal: 'Normal', large: 'Large', xlarge: 'Extra large' },
     versesNote: '',
+  },
+  about: {
+    installTitle: 'Create a shortcut',
+    installText: 'Add it to your phone’s screen and open it like any other app.',
+    iphone: {
+      name: 'iPhone, with Safari',
+      steps: [
+        'Open rosario.urdalab.dev',
+        'Tap Share',
+        'Choose “Add to Home Screen”',
+      ],
+    },
+    android: {
+      name: 'Android, with Chrome',
+      steps: [
+        'Open rosario.urdalab.dev',
+        'Tap the menu',
+        'Choose “Add to Home screen” or “Install”',
+      ],
+    },
+    installNote: 'The name of each option may vary a little on your phone.',
+    offlineTitle: 'Works offline',
+    offlineText:
+      'Open it once while connected and wait a few seconds. After that you can pray anywhere, even without internet.',
+    setupTitle: 'Make it yours',
+    mysteries: {
+      name: 'Mysteries of the day',
+      text: 'The app shows the ones that belong to each day of the week.',
+    },
+    motive: {
+      name: 'Rosary intention',
+      text: 'Before you begin, choose your intention: the rosary of the day, the departed, the sick or the family. Each has its own short prayers.',
+    },
+    settingsText: 'Change the language and colors, add the litany and choose which short prayers to pray.',
+    whyTitle: 'Why I made it',
+    why: [
+      'Whenever I wanted to pray the rosary, I looked for a guide on my phone. I found old pages, dull PDFs and ads that made it a chore.',
+      'So I designed a simple app, easy to use and to set up, to make praying easier. You only need to swipe the screen with your finger.',
+    ],
   },
   days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
   sets: {

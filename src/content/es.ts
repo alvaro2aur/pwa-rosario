@@ -11,6 +11,7 @@ export const es: Content = {
     home: 'Inicio',
     audioTitle: 'Reflexión en audio',
     config: 'Configuración',
+    about: 'Acerca de la aplicación',
     language: 'Idioma',
     colors: 'Colores',
     jacTitle: 'Jaculatorias',
@@ -30,6 +31,46 @@ export const es: Content = {
     textSize: 'Tamaño de letra',
     sizes: { normal: 'Normal', large: 'Grande', xlarge: 'Muy grande' },
     versesNote: 'Citas bíblicas: adaptación propia de la traducción de Félix Torres Amat.',
+  },
+  about: {
+    installTitle: 'Crear un acceso directo',
+    installText: 'Agrégala a la pantalla de tu teléfono y ábrela como cualquier otra aplicación.',
+    iphone: {
+      name: 'iPhone, con Safari',
+      steps: [
+        'Abre rosario.urdalab.dev',
+        'Toca Compartir',
+        'Elige «Agregar a pantalla de inicio»',
+      ],
+    },
+    android: {
+      name: 'Android, con Chrome',
+      steps: [
+        'Abre rosario.urdalab.dev',
+        'Toca el menú',
+        'Elige «Agregar a la pantalla principal» o «Instalar»',
+      ],
+    },
+    installNote: 'El nombre de cada opción puede cambiar un poco según tu teléfono.',
+    offlineTitle: 'Funciona sin internet',
+    offlineText:
+      'Ábrela una vez con conexión y espera unos segundos. Después puedes rezar en cualquier lugar, aunque no tengas internet.',
+    setupTitle: 'A tu manera',
+    mysteries: {
+      name: 'Misterios del día',
+      text: 'La aplicación te muestra los que corresponden según el día de la semana.',
+    },
+    motive: {
+      name: 'Motivo del rosario',
+      text: 'Antes de empezar, elige tu intención: el rosario del día, los difuntos, los enfermos o la familia. Cada una tiene sus jaculatorias.',
+    },
+    settingsText:
+      'Cambia el idioma y los colores, añade las letanías y marca qué jaculatorias quieres rezar.',
+    whyTitle: 'Por qué la hice',
+    why: [
+      'Cada vez que quería rezar el rosario, buscaba una guía en el teléfono. Encontraba páginas viejas, PDF sin gracia y anuncios que hacían engorrosa la experiencia.',
+      'Por eso diseñé una aplicación simple, fácil de usar y de configurar, para facilitar el rezo. Solo hay que deslizar la pantalla con el dedo.',
+    ],
   },
   days: ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'],
   sets: {

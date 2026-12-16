@@ -40,3 +40,11 @@ export function CheckRow({ label, checked, onChange }: CheckRowProps) {
     </label>
   );
 }
+
+export function SettingsIcon({ size = 22 }: { size?: number }) {
+  return (
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24">
+      <path d="M4 7h10M18 7h2M4 17h2M10 17h10" /><circle cx="16" cy="7" r="2" /><circle cx="8" cy="17" r="2" />
+    </svg>
+  );
+}
